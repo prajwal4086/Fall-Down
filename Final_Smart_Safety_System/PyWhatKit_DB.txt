@@ -1,0 +1,25 @@
+Date: 20/5/2026
+Time: 21:30
+Phone Number: +919353671382
+Message: Test message from AI Fall Detection System
+--------------------
+Date: 20/5/2026
+Time: 21:39
+Phone Number: +919876543210
+Message: 🚨 Emergency Alert!Person fall detected.Please check immediately.
+--------------------
+Date: 20/5/2026
+Time: 21:41
+Phone Number: +919353671382
+Message: 🚨 Emergency Alert!Person fall detected.Please check immediately.
+--------------------
+Date: 20/5/2026
+Time: 21:48
+Phone Number: +919353671382
+Message: 🚨 Emergency Alert!Person fall detected.Please check immediately.
+--------------------
+Date: 20/5/2026
+Time: 21:54
+Phone Number: +919353671382
+Message: 🚨 Emergency Alert!Person fall detected.Please check immediately.
+--------------------
